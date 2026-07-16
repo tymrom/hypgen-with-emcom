@@ -1,0 +1,13 @@
+data/
+**/__pycache__/
+*.egg-info/
+.env
+venv/
+outputs/
+wandb/
+logs/
+out/
+models_output
+MARTI
+
+.idea/
